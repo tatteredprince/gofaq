@@ -17,6 +17,7 @@
 
 ```go
 var err error
+fmt.Println(err == nil)
 fmt.Println(err.Error())  // какое значение имеет err по умолчанию?
 ```
 
