@@ -99,6 +99,29 @@ func main() {
 ```
 
 ```go
+package main
+
+import "fmt"
+
+type Int int
+
+func (i Int) incByVal() { i += 1 }
+
+func (i *Int) incByAddr() { *i += 1 }
+
+func main() {
+	x := Int(1)
+	y := &x
+	x.incByVal()
+	y.incByVal()
+	fmt.Println(x)
+	x.incByAddr()
+	y.incByAddr()
+	fmt.Println(x)
+}
+```
+
+```go
 var i, v int
 f := func() {
   i++
