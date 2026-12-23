@@ -71,19 +71,19 @@ fmt.Println(v.(CustomError) == nil)
 ```go
 type CustomError string
 
-func (e CustomError) Error() string {  // что выведется если не определять этот метод?
+func (e CustomError) Error() string { // что выведется если не определять этот метод?
 	return string(e)
 }
 
-func customError() error {   // какой тип возвращаемого значения?
-	var err *CustomError     // какой тип у локальной переменной?
+func customError() error {      // какой тип возвращаемого значения?
+	var err *CustomError    // какой статический тип у переменной?
 	fmt.Println(err == nil)
-	return err               // какой внутренний тип у возвращаемого объекта типа error? 
+	return err              // какой динамический тип у возвращаемого объекта?
 }
 
 func simpleError() error {
 	var err error
-	fmt.Println(err == nil)  // когда переменная типа error равна nil?
+	fmt.Println(err == nil) // когда переменная типа error равна nil?
 	return err
 }
 
