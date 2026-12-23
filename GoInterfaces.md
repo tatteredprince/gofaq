@@ -100,4 +100,19 @@ func main() {
 }
 ```
 
+```go
+type CustomError string
+
+func (e CustomError) Error() string {
+	return string(e)
+}
+
+const errNewObject = CustomError("cannot create new object")
+
+func main() {
+	var _ error = CustomError("type satisfaction assert")
+	fmt.Println(errNewObject)
+}
+```
+
 </details>
