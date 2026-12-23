@@ -35,4 +35,16 @@ for i, c := range chars {
 }
 ```
 
+```go
+strEn, strRu, strCn := "John", "Маша", "傑基"
+fmt.Println(len(strEn), len(strRu), len(strCn))
+fmt.Println(strEn[:3], strRu[:3])
+for i, el := range strRu {
+  fmt.Println(i, el)
+}
+for i := 0; i < len(strRu); i++ {
+  fmt.Println(strRu[i])
+}
+```
+
 </details>
