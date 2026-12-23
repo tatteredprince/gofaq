@@ -54,6 +54,17 @@
   <summary><h3>Что выведет код?</h3></summary>
 
 ```go
+s := make([]int, 0, 10)
+for i := 0; i < 100_000; i++ {
+	go func() {
+		s = append(s, i)
+	}()
+}
+time.Sleep(time.Second)
+fmt.Println(len(s), cap(s))
+```
+
+```go
 var wg sync.WaitGroup
 wg.Add(5)
 var i int                // как изменится вывод если объявить i как переменную цикла на следующей строке?
