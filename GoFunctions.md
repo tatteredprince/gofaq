@@ -208,4 +208,11 @@ panic("golang is dead")
 fmt.Println("Ending")
 ```
 
+```go
+defer fmt.Println("run defer")
+fmt.Println("start")
+os.Exit(1)
+fmt.Println("end")
+```
+
 </details>
