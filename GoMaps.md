@@ -18,6 +18,13 @@
   <summary><h3>Что выведет код?</h3></summary>
 
 ```go
+var mp map[int]int
+fmt.Println(mp[4])
+mp[2] = 1
+fmt.Println(mp)
+```
+
+```go
 m := map[string]int{"a": 1, "b": 0, "c": 3}
 e := new(m["b"])
 e = &m["b"]
