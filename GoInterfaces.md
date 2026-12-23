@@ -75,7 +75,7 @@ func (e CustomError) Error() string { // что выведется если не
 	return string(e)
 }
 
-func customError() error {      // какой тип возвращаемого значения?
+func customError() error {      // какой статический тип у возвращаемого значения?
 	var err *CustomError    // какой статический тип у переменной?
 	fmt.Println(err == nil)
 	return err              // какой динамический тип у возвращаемого объекта?
