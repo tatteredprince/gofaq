@@ -91,4 +91,28 @@ f := func(v *string) string {
 fmt.Println(f(nil), f(&name))
 ```
 
+```go
+const (
+  a = 1
+  b = 1.0
+)
+fmt.Println(a == b)
+```
+
+```go
+const (
+  a int32 = 1
+  b int64 = 1
+)
+fmt.Println(a == b)
+```
+
+```go
+var (
+  a int32 = 1
+  b int64 = 1
+)
+fmt.Println(a == b)
+```
+
 </details>
