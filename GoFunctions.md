@@ -75,10 +75,6 @@ f() = map[string]int{"one": 1, "two": 2, "three": 3}
 ```
 
 ```go
-package main
-
-import "fmt"
-
 type User struct {
 	Name string
 }
@@ -99,10 +95,6 @@ func main() {
 ```
 
 ```go
-package main
-
-import "fmt"
-
 type Int int
 
 func (i Int) incByVal() { i += 1 }
