@@ -32,6 +32,21 @@
   <summary><h3>Что выведет код?</h3></summary>
 
 ```go
+var f = func() int {
+	fmt.Println("f()")
+	return 0
+}()
+
+func init() {
+	fmt.Println("init()")
+}
+
+func main() {
+	fmt.Println("main()")
+}
+```
+
+```go
 f1 := time.Now
 t := f1()
 f2 := &t.Day
