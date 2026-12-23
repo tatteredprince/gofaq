@@ -73,6 +73,22 @@ fmt.Println(v.(CustomError) == nil)
 ```
 
 ```go
+check := func(v any) {
+	if v == nil {
+		fmt.Println("nil")
+	} else {
+		fmt.Println("not nil")
+	}
+}
+var v any
+var vPtr *any
+check(v)
+check(&v)
+check(vPtr)
+check(*vPtr)
+```
+
+```go
 type CustomError string
 
 func (e CustomError) Error() string { // что выведется если не определять этот метод?
