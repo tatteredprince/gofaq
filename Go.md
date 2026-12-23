@@ -101,6 +101,14 @@ fmt.Println(a == b)
 
 ```go
 const (
+  a int32   = 1
+  b float64 = 1.0
+)
+fmt.Println(a == b)
+```
+
+```go
+const (
   a int32 = 1
   b int64 = 1
 )
