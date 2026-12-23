@@ -110,6 +110,8 @@ func (e CustomError) Error() string {
 const errNewObject = CustomError("cannot create new object")
 
 func main() {
+    // Как "улучшить" код чтобы следующая инструкция вызывала
+	// ошибку компиляции "*CustomError does not implement error"?
 	var _ error = (*CustomError)(nil)
 	fmt.Println(errNewObject)
 }
