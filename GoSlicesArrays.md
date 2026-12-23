@@ -190,4 +190,20 @@ a1[2], a2[2] = 8, 9
 fmt.Println(s1, s2)
 ```
 
+```go
+f := func(x []int) {
+	x = append(x, 6)
+	for i := 0; i < len(x); i++ {
+		x[i] = 7
+	}
+	fmt.Println(x)
+}
+s1, s2 := []int{1, 2, 3, 4}, []int{1, 2, 3, 4}
+s1 = append(s1, 5)
+f(s1)
+fmt.Println(s1)
+f(s2)
+fmt.Println(s2)
+```
+
 </details>
