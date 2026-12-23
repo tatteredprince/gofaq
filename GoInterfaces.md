@@ -110,7 +110,7 @@ func (e CustomError) Error() string {
 const errNewObject = CustomError("cannot create new object")
 
 func main() {
-	var _ error = CustomError("type satisfaction assert")
+	var _ error = (*CustomError)(nil)
 	fmt.Println(errNewObject)
 }
 ```
