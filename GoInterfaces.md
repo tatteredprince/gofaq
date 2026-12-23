@@ -117,4 +117,32 @@ func main() {
 }
 ```
 
+```go
+type Edible struct {
+	Name string
+}
+
+type Cleaner interface {
+	Clean()
+}
+
+func (e Edible) Eat() {
+	fmt.Printf("ate %s\n", e.Name)
+}
+
+func (e Edible) Clean() {
+fmt.Printf("clean %s\n", e.Name)
+}
+
+type Fruit struct {
+	Edible
+	SugarCount float64
+}
+
+func main() {
+	apple := Fruit{Edible{"Apple"}, 7843.34}
+	apple.Eat()
+}
+```
+
 </details>
