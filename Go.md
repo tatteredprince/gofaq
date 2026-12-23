@@ -75,4 +75,20 @@
 \
 У каких типов данных значение по умолчанию `nil`?\
 \
-Преимущества и недостатки `ORM`. Какие `ORM` библиотеки в `Go` знаете?
+Преимущества и недостатки `ORM`. Какие `ORM` библиотеки в `Go` знаете?\
+\
+<details open>
+  <summary><h3>Что выведет код?</h3></summary>
+
+```go
+const name = "John"
+f := func(v *string) string {
+  if v == nil {
+    return ""
+  }
+  return *v
+}
+fmt.Println(f(nil), f(&name))
+```
+
+</details>
